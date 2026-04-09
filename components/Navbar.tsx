@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X } from "lucide-react"
 
 const WA_AGENDAR = `https://wa.me/5511999999999?text=${encodeURIComponent(
-  "Ola Andre, vim pelo site e gostaria de agendar uma visita."
+  "Olá André, vim pelo site e gostaria de agendar uma visita."
 )}`
 
 export default function Navbar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
@@ -37,7 +37,7 @@ export default function Navbar({ alwaysSolid = false }: { alwaysSolid?: boolean 
           href="/"
           className={`text-lg font-light tracking-wide transition-colors duration-300 ${textColor}`}
         >
-          Andre Zaghi
+          André Zaghi
         </Link>
 
         {/* Desktop nav */}
@@ -46,7 +46,7 @@ export default function Navbar({ alwaysSolid = false }: { alwaysSolid?: boolean 
             href="/#imoveis"
             className={`text-sm transition-colors duration-300 ${textColor} ${linkHover}`}
           >
-            Imoveis
+            Imóveis
           </Link>
           <Link
             href="/#anuncie"
@@ -81,7 +81,7 @@ export default function Navbar({ alwaysSolid = false }: { alwaysSolid?: boolean 
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.18, ease: "easeOut" }}
+            transition={{ duration: 0.18, ease: "easeOut" as const }}
             className="absolute left-0 right-0 top-16 flex flex-col gap-5 bg-white px-6 py-5 shadow-md md:hidden"
           >
             <Link
@@ -89,7 +89,7 @@ export default function Navbar({ alwaysSolid = false }: { alwaysSolid?: boolean 
               className="text-sm text-brand-dark transition-colors duration-300 hover:text-brand-accent"
               onClick={() => setMenuOpen(false)}
             >
-              Imoveis
+              Imóveis
             </Link>
             <Link
               href="/#anuncie"

@@ -7,7 +7,7 @@ const fadeUp: Variants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" },
+    transition: { duration: 0.6, ease: "easeOut" as const },
   },
 }
 
@@ -31,15 +31,15 @@ export default function AnuncieCTA() {
             className="mb-5 text-center leading-snug text-white"
             style={{ fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 300 }}
           >
-            Seu imovel vendido mais rapido e pelo preco certo.
+            Seu imóvel vendido mais rápido e pelo preço certo.
           </motion.h2>
 
           <motion.p
             variants={fadeUp}
             className="mb-10 text-center leading-relaxed text-[#9A9A9A]"
           >
-            Atendo proprietarios que buscam agilidade e transparencia.
-            <br className="hidden sm:block" /> Sem burocracia, sem enrolacao.
+            Atendo proprietários que buscam agilidade e transparência.
+            <br className="hidden sm:block" /> Sem burocracia, sem enrolação.
           </motion.p>
 
           <motion.div variants={fadeUp} className="flex flex-col gap-3">
@@ -70,7 +70,7 @@ export default function AnuncieCTA() {
             variants={fadeUp}
             className="mt-5 text-center text-xs text-[#9A9A9A]"
           >
-            Respondo em ate 2 horas em dias uteis.
+            Respondo em até 2 horas em dias úteis.
           </motion.p>
         </motion.div>
       </div>

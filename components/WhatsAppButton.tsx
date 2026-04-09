@@ -4,8 +4,8 @@ export default function WhatsAppButton({
   propertyTitle?: string
 }) {
   const text = propertyTitle
-    ? `Ola Andre, estou interessado no imovel "${propertyTitle}". Podemos conversar?`
-    : "Ola Andre, vim pelo site e gostaria de saber mais sobre os imoveis."
+    ? `Olá André, estou interessado no imóvel "${propertyTitle}". Podemos conversar?`
+    : "Olá André, vim pelo site e gostaria de saber mais sobre os imóveis."
 
   const message = encodeURIComponent(text)
 
@@ -20,7 +20,7 @@ export default function WhatsAppButton({
         href={`https://wa.me/5511999999999?text=${message}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Falar com Andre no WhatsApp"
+        aria-label="Falar com André no WhatsApp"
         className="relative flex h-14 w-14 items-center justify-center rounded-full shadow-md transition-transform duration-300 hover:scale-110"
         style={{ backgroundColor: "#25D366" }}
       >

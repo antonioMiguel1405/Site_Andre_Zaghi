@@ -12,7 +12,7 @@ export default function Footer() {
               className="mb-3 inline-block tracking-wide text-white"
               style={{ fontSize: 18, fontWeight: 300 }}
             >
-              Andre Zaghi
+              André Zaghi
             </Link>
             <p className="text-sm leading-relaxed text-brand-muted">
               Curadoria de oportunidades em SP
@@ -25,7 +25,7 @@ export default function Footer() {
               href="/#imoveis"
               className="text-sm text-brand-muted transition-colors duration-300 hover:text-white"
             >
-              Imoveis
+              Imóveis
             </Link>
             <Link
               href="/#anuncie"
@@ -54,7 +54,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8">
           <p className="text-center text-[13px] text-brand-muted md:text-left">
-            &copy; {new Date().getFullYear()} Andre Zaghi Corretor de Imoveis
+            &copy; {new Date().getFullYear()} André Zaghi Corretor de Imóveis
           </p>
         </div>
       </div>
