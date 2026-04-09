@@ -8,7 +8,7 @@ const fadeUp: Variants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" },
+    transition: { duration: 0.6, ease: "easeOut" as const },
   },
 }
 
@@ -18,9 +18,9 @@ const textContainer: Variants = {
 }
 
 const stats = [
-  { value: "R$ 2M+", label: "em intermediacoes" },
+  { value: "R$ 2M+", label: "em intermediações" },
   { value: "4 bairros", label: "mapeados e analisados" },
-  { value: "48h", label: "tempo medio de resposta" },
+  { value: "48h", label: "tempo médio de resposta" },
 ]
 
 export default function About() {
@@ -34,11 +34,11 @@ export default function About() {
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
+            transition={{ duration: 0.7, ease: "easeOut" as const }}
           >
             <Image
               src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600"
-              alt="Andre Zaghi, corretor de imoveis em Sao Paulo"
+              alt="André Zaghi, corretor de imóveis em São Paulo"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -56,7 +56,7 @@ export default function About() {
               variants={fadeUp}
               className="mb-4 text-xs uppercase tracking-[0.2em] text-brand-accent"
             >
-              sobre o Andre
+              sobre o André
             </motion.p>
 
             <motion.h2
@@ -64,7 +64,7 @@ export default function About() {
               className="mb-6 leading-snug text-brand-dark"
               style={{ fontSize: "clamp(28px, 3.5vw, 42px)", fontWeight: 300 }}
             >
-              Curadoria e o que separa um bom negocio de um otimo negocio.
+              Curadoria é o que separa um bom negócio de um ótimo negócio.
             </motion.h2>
 
             <motion.p
@@ -72,7 +72,7 @@ export default function About() {
               className="mb-4 leading-relaxed text-brand-muted"
             >
               Especializado em apartamentos com potencial de reforma nos bairros
-              mais valorizados de Sao Paulo, Andre garimpeia imoveis subavaliados
+              mais valorizados de São Paulo, André garimpeia imóveis subavaliados
               que, com o olhar certo, se tornam as melhores oportunidades do
               mercado.
             </motion.p>
@@ -82,9 +82,9 @@ export default function About() {
               className="leading-relaxed text-brand-muted"
             >
               Criado no interior de SP, trouxe para a capital um jeito direto de
-              trabalhar: sem enrolacao, com profundo conhecimento de Jardins,
-              Higienopolis, Bela Vista e Centro. Um olhar de fora que enxerga o
-              que quem esta dentro ja nao ve.
+              trabalhar: sem enrolação, com profundo conhecimento de Jardins,
+              Higienópolis, Bela Vista e Centro. Um olhar de fora que enxerga o
+              que quem está dentro já não vê.
             </motion.p>
 
             {/* Stats */}

@@ -9,13 +9,13 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Andre Zaghi | Corretor de Imoveis de Luxo em Sao Paulo",
+  title: "André Zaghi | Corretor de Imóveis de Luxo em São Paulo",
   description:
-    "Curadoria de apartamentos com potencial de reforma em Jardins, Higienopolis, Bela Vista e Centro de Sao Paulo. Atendimento exclusivo.",
+    "Curadoria de apartamentos com potencial de reforma em Jardins, Higienópolis, Bela Vista e Centro de São Paulo. Atendimento exclusivo.",
   openGraph: {
-    title: "Andre Zaghi | Corretor de Imoveis de Luxo em Sao Paulo",
+    title: "André Zaghi | Corretor de Imóveis de Luxo em São Paulo",
     description:
-      "Apartamentos e coberturas de alto padrao nos melhores bairros de Sao Paulo.",
+      "Apartamentos e coberturas de alto padrão nos melhores bairros de São Paulo.",
     type: "website",
     locale: "pt_BR",
   },

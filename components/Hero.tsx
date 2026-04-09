@@ -13,7 +13,7 @@ const fadeUp: Variants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" },
+    transition: { duration: 0.6, ease: "easeOut" as const },
   },
 }
 
@@ -52,7 +52,7 @@ export default function Hero() {
               className="mb-10 text-lg leading-relaxed text-white/80"
             >
               Curadoria de apartamentos com potencial de reforma em Jardins,
-              Higienopolis, Bela Vista e Centro.
+              Higienópolis, Bela Vista e Centro.
             </motion.p>
 
             <motion.div variants={fadeUp} className="flex flex-wrap gap-4">
@@ -60,13 +60,13 @@ export default function Hero() {
                 href="#imoveis"
                 className="rounded-sm bg-brand-accent px-8 py-3 text-sm font-medium text-white transition-opacity duration-300 hover:opacity-90"
               >
-                Ver Imoveis
+                Ver Imóveis
               </a>
               <a
                 href="#anuncie"
                 className="rounded-sm border border-white bg-transparent px-8 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-white/10"
               >
-                Anunciar Imovel
+                Anunciar Imóvel
               </a>
             </motion.div>
           </motion.div>
